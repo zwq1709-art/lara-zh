@@ -1,0 +1,19 @@
+/* lara 简体中文本地化 */
+"OK" = "好";
+"Cancel" = "取消";
+"Delete" = "删除";
+"Rename" = "重命名";
+"Copy" = "复制";
+"Paste" = "粘贴";
+"Share" = "分享";
+"Settings" = "设置";
+"Tools" = "工具";
+"Files" = "文件";
+"Run Exploit" = "运行漏洞利用";
+"Fetch Kernelcache" = "获取 kernelcache";
+"No offsets found!" = "未找到偏移量！";
+"Kernel Read Write" = "内核读写";
+"Respring" = "注销重启";
+"Information" = "信息";
+"Licenses" = "开源许可";
+"Copy to Clipboard" = "复制到剪贴板";
